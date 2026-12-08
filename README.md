@@ -71,7 +71,6 @@ Proyecto nacido en Puerto Rico para centralizar la visibilidad de animales resca
 
 2. **Importar la base de datos base:**
    Importa [`database.sql`](database.sql) en MySQL/MariaDB (por ejemplo desde phpMyAdmin o CLI). Este script crea la base de datos `mypethome`, las tablas `administradores` y `mascotas` (con `ENUM('Perro', 'Gato', 'Otro')`) e inserta datos de ejemplo junto con la cuenta administrativa inicial `admin@correo.com`.
-   > Cambia la contraseña de `admin@correo.com` antes de publicar en un entorno real.
 
 3. **Configurar variables de entorno o configuración local:**
    El proyecto resuelve la configuración en `config/environment.php` con el siguiente orden de prioridad:
