@@ -79,7 +79,7 @@ Proyecto nacido en Puerto Rico para centralizar la visibilidad de animales resca
    3. `$_SERVER[$key]`
    4. `config/local.php` (opcional para hostings compartidos sin variables de entorno; este archivo está ignorado en Git).
 
-   Usa [`.env.example`](.env.example) como referencia para las variables disponibles (el proyecto no carga archivos `.env` automáticamente):
+   Las variables disponibles (el proyecto no carga archivos `.env` automáticamente) son las siguientes:
 
    | Variable | Valor por defecto local | Descripción |
    | --- | --- | --- |
@@ -185,7 +185,6 @@ Authorization: Bearer TU_TOKEN_JWT
 
 ```text
 mypethome/
-├── .env.example                 # Referencia de variables de entorno
 ├── .gitignore                   # Exclusiones de Git (secrets, uploads, docs locales)
 ├── README.md                    # Documentación principal del proyecto
 ├── database.sql                 # Esquema base e inicialización MySQL
